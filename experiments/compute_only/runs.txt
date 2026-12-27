@@ -1,0 +1,8 @@
+# Prefill and three sizes of the copy kernel next to a kernel that uses no memory.
+# The paper uses 92 repetitions per session.
+# Each line: name, command, options (see src/interference --help).
+
+prefill_spin  pair --measured prefill --colocated spin --blocks 6 --weight-copies 1
+copy8_spin    pair --measured copy:8 --colocated spin --blocks 6 --weight-copies 1
+copy12_spin   pair --measured copy:12 --colocated spin --blocks 6 --weight-copies 1
+copy16_spin   pair --measured copy:16 --colocated spin --blocks 6 --weight-copies 1

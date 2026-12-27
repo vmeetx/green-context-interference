@@ -1,0 +1,17 @@
+session,run,repetition,ms_other_sms_idle,ms_other_sms_held,idle_over_held
+node1,confined_prefill2,1,1.64463,1.63761,1.00428
+node1,confined_prefill2,2,1.65067,1.6166,1.02107
+node1,confined_prefill2,3,1.65092,1.61888,1.01979
+node1,confined_prefill2,4,1.6511,1.63684,1.00871
+node1,confined_prefill2,5,1.68237,1.61155,1.04395
+node1,confined_prefill2,6,1.63663,1.61216,1.01518
+node1,confined_prefill2,7,1.65135,1.58379,1.04265
+node1,confined_prefill2,8,1.62328,1.64296,0.988022
+node1,unconfined_prefill2,1,1.2713,1.6362,0.77698
+node1,unconfined_prefill2,2,1.30804,1.63081,0.802077
+node1,unconfined_prefill2,3,1.2468,1.81002,0.688835
+node1,unconfined_prefill2,4,1.16029,1.71114,0.678079
+node1,unconfined_prefill2,5,1.30855,1.64658,0.794705
+node1,unconfined_prefill2,6,1.30875,1.71163,0.764619
+node1,unconfined_prefill2,7,1.23509,1.70294,0.725272
+node1,unconfined_prefill2,8,1.22417,1.74199,0.702744

@@ -1,0 +1,44 @@
+# Five kernels on 24, 40, 64 and 88 SMs, next to decode on the other SMs.
+# The paper uses 6 repetitions per session.
+# Each line: name, command, options (see src/interference --help).
+
+prefill_24sms_alone     pair --sms 24 --measured prefill
+prefill_24sms_decode1   pair --sms 24 --measured prefill --colocated decode:1
+prefill2_24sms_alone    pair --sms 24 --measured prefill2 --blocks 8
+prefill2_24sms_decode1  pair --sms 24 --measured prefill2 --colocated decode:1 --blocks 8
+decode_24sms_alone      pair --sms 24 --measured decode
+decode_24sms_decode1    pair --sms 24 --measured decode --colocated decode:1
+decode2_24sms_alone     pair --sms 24 --measured decode2
+decode2_24sms_decode1   pair --sms 24 --measured decode2 --colocated decode:1
+copy_24sms_alone        pair --sms 24 --measured copy
+copy_24sms_decode1      pair --sms 24 --measured copy --colocated decode:1
+prefill_40sms_alone     pair --sms 40 --measured prefill
+prefill_40sms_decode1   pair --sms 40 --measured prefill --colocated decode:1
+prefill2_40sms_alone    pair --sms 40 --measured prefill2 --blocks 8
+prefill2_40sms_decode1  pair --sms 40 --measured prefill2 --colocated decode:1 --blocks 8
+decode_40sms_alone      pair --sms 40 --measured decode
+decode_40sms_decode1    pair --sms 40 --measured decode --colocated decode:1
+decode2_40sms_alone     pair --sms 40 --measured decode2
+decode2_40sms_decode1   pair --sms 40 --measured decode2 --colocated decode:1
+copy_40sms_alone        pair --sms 40 --measured copy
+copy_40sms_decode1      pair --sms 40 --measured copy --colocated decode:1
+prefill_64sms_alone     pair --sms 64 --measured prefill
+prefill_64sms_decode1   pair --sms 64 --measured prefill --colocated decode:1
+prefill2_64sms_alone    pair --sms 64 --measured prefill2 --blocks 8
+prefill2_64sms_decode1  pair --sms 64 --measured prefill2 --colocated decode:1 --blocks 8
+decode_64sms_alone      pair --sms 64 --measured decode
+decode_64sms_decode1    pair --sms 64 --measured decode --colocated decode:1
+decode2_64sms_alone     pair --sms 64 --measured decode2
+decode2_64sms_decode1   pair --sms 64 --measured decode2 --colocated decode:1
+copy_64sms_alone        pair --sms 64 --measured copy
+copy_64sms_decode1      pair --sms 64 --measured copy --colocated decode:1
+prefill_88sms_alone     pair --sms 88 --measured prefill
+prefill_88sms_decode1   pair --sms 88 --measured prefill --colocated decode:1
+prefill2_88sms_alone    pair --sms 88 --measured prefill2 --blocks 8
+prefill2_88sms_decode1  pair --sms 88 --measured prefill2 --colocated decode:1 --blocks 8
+decode_88sms_alone      pair --sms 88 --measured decode
+decode_88sms_decode1    pair --sms 88 --measured decode --colocated decode:1
+decode2_88sms_alone     pair --sms 88 --measured decode2
+decode2_88sms_decode1   pair --sms 88 --measured decode2 --colocated decode:1
+copy_88sms_alone        pair --sms 88 --measured copy
+copy_88sms_decode1      pair --sms 88 --measured copy --colocated decode:1

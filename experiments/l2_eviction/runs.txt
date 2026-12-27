@@ -1,0 +1,8 @@
+# Prefill next to decode, with the activations of prefill kept in L2 or the weights of decode evicted first.
+# The paper uses 8 repetitions per session.
+# Each line: name, command, options (see src/interference --help).
+
+prefill_decode1                   pair --measured prefill --colocated decode:1
+prefill_decode1_keep_activations  pair --measured prefill --colocated decode:1 --keep activations
+prefill_decode1_keep_unrelated    pair --measured prefill --colocated decode:1 --keep unrelated
+prefill_decode1_evict_weights     pair --measured prefill --colocated decode:1 --evict-first yes

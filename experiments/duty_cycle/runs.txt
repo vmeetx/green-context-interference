@@ -1,0 +1,18 @@
+# Two prefill kernels next to decode that runs all, half or a quarter of the time.
+# The paper uses 8 repetitions per session.
+# Each line: name, command, options (see src/interference --help).
+
+prefill_alone             pair --measured prefill
+prefill_decode1_25pct     pair --measured prefill --colocated decode:1 --active 25
+prefill_decode1_50pct     pair --measured prefill --colocated decode:1 --active 50
+prefill_decode1_100pct    pair --measured prefill --colocated decode:1 --active 100
+prefill_decode64_25pct    pair --measured prefill --colocated decode:64 --active 25
+prefill_decode64_50pct    pair --measured prefill --colocated decode:64 --active 50
+prefill_decode64_100pct   pair --measured prefill --colocated decode:64 --active 100
+prefill2_alone            pair --measured prefill2 --blocks 8
+prefill2_decode1_25pct    pair --measured prefill2 --colocated decode:1 --active 25 --blocks 8
+prefill2_decode1_50pct    pair --measured prefill2 --colocated decode:1 --active 50 --blocks 8
+prefill2_decode1_100pct   pair --measured prefill2 --colocated decode:1 --active 100 --blocks 8
+prefill2_decode64_25pct   pair --measured prefill2 --colocated decode:64 --active 25 --blocks 8
+prefill2_decode64_50pct   pair --measured prefill2 --colocated decode:64 --active 50 --blocks 8
+prefill2_decode64_100pct  pair --measured prefill2 --colocated decode:64 --active 100 --blocks 8

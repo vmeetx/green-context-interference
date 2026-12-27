@@ -1,0 +1,24 @@
+# Two prefill kernels, and the latency of single reads, next to a reader that reads in bursts
+# (100 us on, 100 us off) or steadily (a pause after every 2 KiB).
+# The paper uses 6 repetitions per session.
+# Each line: name, command, options (see src/interference --help).
+
+prefill_alone        pair --measured prefill --launches 1200
+prefill_decode1      pair --measured prefill --colocated decode:1 --launches 1200
+prefill_full         pair --measured prefill --colocated reader --launches 1200
+prefill_bursty       pair --measured prefill --colocated reader --active 50 --launches 1200
+prefill_paced7000    pair --measured prefill --colocated reader --pause 7000 --launches 1200
+prefill_paced9500    pair --measured prefill --colocated reader --pause 9500 --launches 1200
+prefill_paced12500   pair --measured prefill --colocated reader --pause 12500 --launches 1200
+prefill2_alone       pair --measured prefill2
+prefill2_decode1     pair --measured prefill2 --colocated decode:1
+prefill2_full        pair --measured prefill2 --colocated reader
+prefill2_bursty      pair --measured prefill2 --colocated reader --active 50
+prefill2_paced7000   pair --measured prefill2 --colocated reader --pause 7000
+prefill2_paced9500   pair --measured prefill2 --colocated reader --pause 9500
+prefill2_paced12500  pair --measured prefill2 --colocated reader --pause 12500
+latency_full         latency --colocated reader --blocks 10
+latency_bursty       latency --colocated reader --active 50 --blocks 10
+latency_paced7000    latency --colocated reader --pause 7000 --blocks 10
+latency_paced9500    latency --colocated reader --pause 9500 --blocks 10
+latency_paced12500   latency --colocated reader --pause 12500 --blocks 10

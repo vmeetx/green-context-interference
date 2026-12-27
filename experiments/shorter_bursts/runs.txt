@@ -1,0 +1,12 @@
+# Two prefill kernels next to a reader that reads for a quarter or half of the time.
+# The paper uses 6 repetitions per session.
+# Each line: name, command, options (see src/interference --help).
+
+prefill_alone         pair --measured prefill --launches 1200
+prefill_reader25pct   pair --measured prefill --colocated reader --active 25 --launches 1200
+prefill_reader50pct   pair --measured prefill --colocated reader --active 50 --launches 1200
+prefill2_alone        pair --measured prefill2
+prefill2_reader25pct  pair --measured prefill2 --colocated reader --active 25
+prefill2_reader50pct  pair --measured prefill2 --colocated reader --active 50
+latency_reader25pct   latency --colocated reader --active 25 --blocks 10
+latency_reader50pct   latency --colocated reader --active 50 --blocks 10

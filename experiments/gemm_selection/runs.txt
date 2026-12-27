@@ -1,0 +1,24 @@
+# The kernels that cuBLASLt proposes for the whole GPU and for partitions, and the eight
+# candidates for the down projection of prefill next to decode and next to prefill.
+# The paper uses 6 repetitions per session.
+# Each line: name, command, options (see src/interference --help).
+
+candidates_40sms    candidates --sms 40 --colocated prefill2
+candidates_88sms    candidates --sms 88 --colocated prefill2
+candidates_96sms    candidates --sms 96 --colocated prefill2
+decode_candidate0   pair --measured decode --colocated prefill-down --candidate 0
+decode_candidate1   pair --measured decode --colocated prefill-down --candidate 1
+decode_candidate2   pair --measured decode --colocated prefill-down --candidate 2
+decode_candidate3   pair --measured decode --colocated prefill-down --candidate 3
+decode_candidate4   pair --measured decode --colocated prefill-down --candidate 4
+decode_candidate5   pair --measured decode --colocated prefill-down --candidate 5
+decode_candidate6   pair --measured decode --colocated prefill-down --candidate 6
+decode_candidate7   pair --measured decode --colocated prefill-down --candidate 7
+prefill_candidate0  pair --measured prefill --colocated prefill-down --candidate 0
+prefill_candidate1  pair --measured prefill --colocated prefill-down --candidate 1
+prefill_candidate2  pair --measured prefill --colocated prefill-down --candidate 2
+prefill_candidate3  pair --measured prefill --colocated prefill-down --candidate 3
+prefill_candidate4  pair --measured prefill --colocated prefill-down --candidate 4
+prefill_candidate5  pair --measured prefill --colocated prefill-down --candidate 5
+prefill_candidate6  pair --measured prefill --colocated prefill-down --candidate 6
+prefill_candidate7  pair --measured prefill --colocated prefill-down --candidate 7

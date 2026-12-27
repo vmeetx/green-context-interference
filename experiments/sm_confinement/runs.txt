@@ -1,0 +1,6 @@
+# Is a kernel faster if the SMs outside its partition are idle?
+# The paper uses 8 repetitions per session.
+# Each line: name, command, options (see src/interference --help).
+
+confined_prefill2    confinement --colocated prefill2 --partition partition
+unconfined_prefill2  confinement --colocated prefill2 --partition whole

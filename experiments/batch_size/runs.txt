@@ -1,0 +1,16 @@
+# Prefill and the copy kernel next to decode at five batch sizes.
+# The paper uses 6 repetitions per session.
+# Each line: name, command, options (see src/interference --help).
+
+prefill_alone      pair --measured prefill
+prefill_decode1    pair --measured prefill --colocated decode:1
+prefill_decode8    pair --measured prefill --colocated decode:8
+prefill_decode16   pair --measured prefill --colocated decode:16
+prefill_decode64   pair --measured prefill --colocated decode:64
+prefill_decode256  pair --measured prefill --colocated decode:256
+copy_alone         pair --measured copy
+copy_decode1       pair --measured copy --colocated decode:1
+copy_decode8       pair --measured copy --colocated decode:8
+copy_decode16      pair --measured copy --colocated decode:16
+copy_decode64      pair --measured copy --colocated decode:64
+copy_decode256     pair --measured copy --colocated decode:256

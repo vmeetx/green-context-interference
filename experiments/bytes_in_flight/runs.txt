@@ -1,0 +1,13 @@
+# Prefill and the copy kernel next to a synthetic GEMV with 3 or 9 MB of loads in flight:
+# 92 SMs x blocks per SM x 256 threads x loads per thread x 16 bytes.
+# The paper uses 8 repetitions per session.
+# Each line: name, command, options (see src/interference --help).
+
+prefill_alone    pair --measured prefill
+prefill_decode1  pair --measured prefill --colocated decode:1
+prefill_gemv3mb  pair --measured prefill --colocated gemv --gemv-loads 4 --gemv-blocks 2
+prefill_gemv9mb  pair --measured prefill --colocated gemv --gemv-loads 8 --gemv-blocks 3
+copy_alone       pair --measured copy --launches 240
+copy_decode1     pair --measured copy --colocated decode:1 --launches 240
+copy_gemv3mb     pair --measured copy --colocated gemv --gemv-loads 4 --gemv-blocks 2 --launches 240
+copy_gemv9mb     pair --measured copy --colocated gemv --gemv-loads 8 --gemv-blocks 3 --launches 240

@@ -1,0 +1,10 @@
+# Prefill and the copy kernel next to the stream kernel, which has fewer bytes in flight than decode.
+# The paper uses 6 repetitions per session.
+# Each line: name, command, options (see src/interference --help).
+
+prefill_alone    pair --measured prefill
+prefill_decode1  pair --measured prefill --colocated decode:1
+prefill_stream   pair --measured prefill --colocated stream
+copy_alone       pair --measured copy
+copy_decode1     pair --measured copy --colocated decode:1
+copy_stream      pair --measured copy --colocated stream
